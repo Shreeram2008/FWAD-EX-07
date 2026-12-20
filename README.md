@@ -25,7 +25,7 @@ Step 6:
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 PROGRAM
-
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -100,7 +100,7 @@ drawFace("happy");
 </script>
 </body>
 </html>
-
+```
 OUTPUT
 <img width="1763" height="899" alt="image" src="https://github.com/user-attachments/assets/e7d1560f-825f-4995-b520-249dacccc81a" />
 
